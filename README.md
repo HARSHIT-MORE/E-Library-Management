@@ -344,22 +344,6 @@ MongoDB
 
 This prevents invalid data from reaching the database.
 
----
-
-# Future Improvements
-
-- Pagination for books and borrowing records
-- Advanced search and filtering
-- Refresh tokens
-- Email reminders for overdue books
-- Book reservations/waitlists
-- Fine calculation for late returns
-- Unit and integration tests
-- Docker containerization
-- CI/CD pipeline
-- Redis caching
-- Audit logs
-- Multi-library/branch support
 
 ---
 
